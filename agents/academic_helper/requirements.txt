@@ -1,0 +1,21 @@
+# Scribe - Academic Notes Manager
+# Requirements - Python 3.11+
+
+# UI Framework
+PyQt6>=6.4.0
+
+# Configuration
+PyYAML>=6.0
+
+# PDF Processing
+pypdf>=3.0.0
+pdfplumber>=0.9.0
+
+# Word Document Processing
+python-docx>=0.8.11
+
+# File Watching
+watchdog>=3.0.0
+
+# Icon Generation
+Pillow>=10.0.0

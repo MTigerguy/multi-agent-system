@@ -1,0 +1,46 @@
+# =============================================================================
+# Academic File Sorter Configuration  
+# =============================================================================
+# Copy this file to data/config.yaml and customize
+# =============================================================================
+
+version: "1.0.1"
+agent_mode: "academic"
+
+source_folder: "%USERPROFILE%\\Downloads"
+academic_base: "C:\\Users\\YourUsername\\Documents"
+personal_base: "C:\\Users\\YourUsername\\Documents\\Personal"
+current_semester: "Fall 2025"
+
+semesters:
+  - name: "Fall 2025"
+    path: "Fall 2025"
+    courses:
+      - folder_name: "SUBJ 101 - Introduction"
+        course_code: "SUBJ 101"
+        professor: "Dr. Smith"
+        enabled: true
+        course_code_patterns: [subj101, "subj 101"]
+        professor_names: [smith, dr smith]
+        topic_keywords: [introduction, basics]
+
+classification:
+  auto_sort_threshold: 80
+  manual_review_threshold: 60
+  content_analysis_enabled: true
+  fuzzy_matching_enabled: true
+
+fallback_categories:
+  Documents:
+    extensions: [pdf, docx, doc, txt]
+    destination: "Personal\\Documents"
+    enabled: true
+
+ui:
+  window_width: 1000
+  window_height: 700
+  theme: "Fusion"
+
+logging:
+  level: "INFO"
+  log_file_path: "data\\logs\\file_sorter.log"

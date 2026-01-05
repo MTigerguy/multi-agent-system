@@ -1,0 +1,56 @@
+# =============================================================================
+# Closing Manager Configuration
+# =============================================================================
+# Copy this file to config.yaml and customize for your setup
+# IMPORTANT: config.yaml is gitignored - never commit your actual config
+# =============================================================================
+
+# Paths - UPDATE THESE FOR YOUR SYSTEM
+paths:
+  closings_folder: "C:\\Users\\YourUsername\\Documents\\Closings"
+  downloads_folder: "C:\\Users\\YourUsername\\Downloads"
+
+# File Number Settings
+file_number:
+  prefix: ""
+  year_format: "%Y"
+  separator: "-"
+  number_digits: 3
+
+# Page Size Definitions (in points)
+page_sizes:
+  letter:
+    width: 612
+    height: 792
+    tolerance: 10
+  legal:
+    width: 612
+    height: 1008
+    tolerance: 10
+
+# Status Options
+statuses:
+  - "Active"
+  - "Pending Docs"
+  - "Scheduled"
+  - "Closed"
+  - "Cancelled"
+
+# UI Settings
+ui:
+  window_width: 1200
+  window_height: 800
+  confirm_before_process: true
+
+# Route Planning
+route_planning:
+  home_base: "123 Main Street, Your City, State ZIP"
+  signing_duration_minutes: 45
+  buffer_minutes: 15
+  # Get free API key at: https://openrouteservice.org/dev/#/signup
+  openrouteservice_api_key: ""
+
+# Logging
+logging:
+  level: "INFO"
+  file: "data/closing_manager.log"

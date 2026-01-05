@@ -1,0 +1,8 @@
+PyQt6>=6.4.0                    # User interface framework
+PyPDF2>=3.0.0                   # PDF text extraction (primary)
+pdfplumber>=0.10.0              # PDF text extraction (fallback)
+PyYAML>=6.0                     # YAML config file reading
+fuzzywuzzy>=0.18.0              # Fuzzy keyword matching
+python-Levenshtein>=0.21.0      # Makes fuzzy matching faster
+python-dateutil>=2.8.0          # Date/time utilities
+pathlib>=1.0.1                  # File path handling

@@ -1,0 +1,50 @@
+# =============================================================================
+# Scribe - Academic Notes Manager Configuration
+# =============================================================================
+# Copy this file to data/config.yaml and customize
+# =============================================================================
+
+version: "1.0.0"
+
+paths:
+  watch_directory: "%USERPROFILE%\\Downloads"
+  academic_base: "C:\\Users\\YourUsername\\Documents"
+  current_semester: "Fall 2025"
+  notes_directory: "data/notes"
+  export_directory: "data/exports"
+
+courses:
+  - code: "COURSE 101"
+    name: "Introduction to Subject"
+    folder_name: "COURSE 101 - Intro"
+    enabled: true
+
+file_watcher:
+  enabled: true
+  auto_start: false
+  extensions: [.pdf, .docx, .pptx, .txt, .md]
+  stability_delay: 2.0
+
+notes:
+  default_sections:
+    - "Lecture Notes"
+    - "Reading Notes"
+    - "Exam Prep"
+  auto_save_interval: 30
+
+duplicate_detection:
+  enabled: true
+  similarity_threshold: 80
+
+export:
+  default_format: "md"
+  open_after_export: true
+
+ui:
+  window_width: 1200
+  window_height: 800
+  theme: "Fusion"
+
+logging:
+  level: "INFO"
+  log_file: "data/logs/scribe.log"

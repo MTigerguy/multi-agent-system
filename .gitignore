@@ -1,0 +1,78 @@
+# =============================================================================
+# Multi-Agent System - Git Ignore File
+# =============================================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+*.egg-info/
+.installed.cfg
+*.egg
+venv/
+ENV/
+.venv/
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+*.sublime-workspace
+
+# Data Files - NEVER COMMIT THESE
+*.db
+*.sqlite
+*.sqlite3
+*.log
+data/logs/
+data/notes/
+data/exports/
+
+# Configuration with secrets
+config.yaml
+data/config.yaml
+
+# Windows
+*.lnk
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+._*
+
+# Test and Coverage
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Secrets
+*.pem
+*.key
+.env
+secrets.yaml
+*_api_key*
+
+# Temp files
+*.tmp
+*.temp
+*.bak
+
+# Keep these
+!config.yaml.example
+!data/config.yaml.example
+!.gitkeep

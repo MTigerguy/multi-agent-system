@@ -1,0 +1,30 @@
+# Academic File Sorter Agent - Requirements
+# Python 3.11.9+
+
+# UI Framework
+PyQt6>=6.4.0
+
+# PDF Processing
+PyPDF2>=3.0.0
+pdfplumber>=0.10.0
+
+# Configuration
+PyYAML>=6.0
+
+# Fuzzy String Matching
+fuzzywuzzy>=0.18.0
+python-Levenshtein>=0.21.0
+
+# Utilities
+python-dateutil>=2.8.0
+pathlib>=1.0.1
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+pytest-qt>=4.2.0
+
+# Code Quality
+black>=22.0.0
+pylint>=2.15.0
+mypy>=1.0.0
